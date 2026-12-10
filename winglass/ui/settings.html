@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Winglass Settings</title>
+<link rel="stylesheet" href="shared/common.css">
+<link rel="stylesheet" href="shared/widgetlib.css">
+<link rel="stylesheet" href="settings.css">
+</head>
+<body>
+<div id="app">
+  <header id="tb" data-tauri-drag-region>
+    <div class="brand" data-tauri-drag-region>
+      <svg viewBox="0 0 24 24" width="20" height="20"><defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a5cff"/><stop offset="1" stop-color="#2d9bff"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#bg1)"/><rect x="6.5" y="13" width="11" height="4" rx="2" fill="#fff"/></svg>
+      <span data-tauri-drag-region>Winglass Settings</span>
+    </div>
+    <div class="wc">
+      <button id="wc-min" title="Minimize"><svg viewBox="0 0 12 12" width="12" height="12"><path d="M2 6h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+      <button id="wc-max" title="Maximize"><svg viewBox="0 0 12 12" width="12" height="12"><rect x="2.2" y="2.2" width="7.6" height="7.6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+      <button id="wc-x" class="x" title="Close"><svg viewBox="0 0 12 12" width="12" height="12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+    </div>
+  </header>
+  <div id="body">
+    <nav id="side">
+      <div class="search"><span id="s-ico"></span><input id="q" type="search" placeholder="Search settings" autocomplete="off" spellcheck="false"></div>
+      <div id="nav"></div>
+      <div id="status"></div>
+    </nav>
+    <main id="main"><div id="page"></div></main>
+  </div>
+  <div id="toast"></div>
+</div>
+<script src="shared/common.js"></script>
+<script src="shared/widgetlib.js"></script>
+<script src="settings-schema.js"></script>
+<script src="settings-comp.js"></script>
+<script src="settings-comp2.js"></script>
+<script src="settings.js"></script>
+</body>
+</html>

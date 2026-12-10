@@ -1,0 +1,35 @@
+WINGLASS - HOE KRIJG IK DE .EXE?
+=================================
+
+Wat je nu hebt is de BRONCODE van Winglass (de "ingredienten"). Het echte programma (de .exe)
+moet nog gebakken worden op een Windows-computer. GitHub doet dat gratis voor je. Het duurt
+ongeveer 15 minuten, bijna alles daarvan is wachten.
+
+STAPPEN
+1. Ga naar https://github.com en maak een gratis account (of log in).
+2. Klik rechtsboven op "+" en dan "New repository". Naam: winglass. Kies Public of Private
+   (allebei werkt). Klik "Create repository".
+3. Pak deze zip uit (rechtsklik > Alles uitpakken) en open de map "winglass".
+4. Klik op de nieuwe repo-pagina op "uploading an existing file". Selecteer ALLES in de map
+   winglass (Ctrl+A) en sleep het naar de pagina. De mappen .github, src-tauri, ui en scripts
+   moeten er ook bij zitten. Klik onderaan op "Commit changes".
+5. Klik bovenaan op "Actions". Het bouwen start vanzelf (gele bol). Wacht tot er een groen
+   vinkje staat (10 tot 20 minuten).
+6. Ga terug naar de hoofdpagina van de repo. Klik rechts op "Releases" en dan op de nieuwste.
+   Download daar Winglass_1.0.0_x64-setup.exe.
+7. Dubbelklik op dat .exe-bestand. Windows kan "Windows heeft uw pc beschermd" tonen omdat het
+   programma niet digitaal ondertekend is: klik "Meer informatie" en dan "Toch uitvoeren".
+   De installer vraagt of Winglass met Windows mee moet starten.
+
+PROGRAMMA OPENEN NA HET INSTALLEREN
+- Startmenu > Winglass, of laat de installer het meteen starten.
+- Het Settings-venster opent zichzelf. Daarna staat Winglass bij de klok (pijltje ^).
+- Settings later openen: Ctrl+Alt+S, of klik op het Winglass-icoon in het dock.
+
+NOODKNOP
+Ctrl+Shift+Alt+R zet je gewone Windows-taakbalk en bureaublad meteen terug.
+
+ALS HET BOUWEN MISLUKT
+Staat er een rood kruisje bij Actions? Klik erop, kopieer de foutmelding (of maak een
+screenshot) en stuur die naar Claude. De Rust-code is nog nooit op Windows gecompileerd,
+dus een kleine fout kan voorkomen. Die los ik dan op.

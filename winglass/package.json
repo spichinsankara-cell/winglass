@@ -1,0 +1,13 @@
+{
+  "name": "winglass",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "check": "node scripts/check-settings.mjs && node scripts/check-js.mjs && node scripts/check-contract.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

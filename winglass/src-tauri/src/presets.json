@@ -1,0 +1,239 @@
+{
+  "mac-classic": {
+    "label": "macOS Classic",
+    "desc": "Frosted dock, classic magnification.",
+    "settings": {
+      "appearance": {
+        "glass": "frosted",
+        "glassOpacity": 0.5,
+        "cornerStyle": "rounded",
+        "cornerRadius": 22,
+        "accent": "#0a84ff",
+        "borderGlow": true,
+        "glassShine": 0.5
+      },
+      "dock": {
+        "style": "floating",
+        "iconSize": 56,
+        "spacing": 8,
+        "padding": 10,
+        "margin": 10,
+        "magnification": true,
+        "magnifyScale": 1.8,
+        "magnifyRadius": 150,
+        "indicatorStyle": "dot",
+        "background": "glass"
+      },
+      "animations": {
+        "preset": "mac",
+        "stiffness": 260,
+        "damping": 22,
+        "mass": 1,
+        "openStyle": "slide",
+        "glideHighlight": false
+      },
+      "icons": {
+        "pack": "system",
+        "plate": false
+      }
+    }
+  },
+  "liquid-glass": {
+    "label": "Liquid Glass",
+    "desc": "Translucent glass, gliding highlight, liquid transitions.",
+    "settings": {
+      "appearance": {
+        "glass": "liquid",
+        "glassOpacity": 0.38,
+        "cornerStyle": "rounded",
+        "cornerRadius": 28,
+        "accent": "#64d2ff",
+        "borderGlow": true,
+        "glassShine": 1.0
+      },
+      "dock": {
+        "style": "floating",
+        "iconSize": 58,
+        "spacing": 10,
+        "padding": 12,
+        "margin": 14,
+        "magnification": true,
+        "magnifyScale": 1.7,
+        "magnifyRadius": 170,
+        "indicatorStyle": "glow",
+        "background": "glass"
+      },
+      "animations": {
+        "preset": "fluid",
+        "stiffness": 190,
+        "damping": 20,
+        "mass": 1.1,
+        "openStyle": "liquid",
+        "glideHighlight": true
+      },
+      "icons": {
+        "pack": "glass-tile",
+        "plate": true
+      }
+    }
+  },
+  "midnight": {
+    "label": "Midnight",
+    "desc": "Dark glass with violet accents.",
+    "settings": {
+      "appearance": {
+        "mode": "dark",
+        "glass": "dark",
+        "glassOpacity": 0.62,
+        "cornerStyle": "rounded",
+        "cornerRadius": 20,
+        "accent": "#bf5af2",
+        "borderGlow": true,
+        "glassShine": 0.6
+      },
+      "dock": {
+        "style": "floating",
+        "iconSize": 52,
+        "spacing": 8,
+        "padding": 9,
+        "margin": 12,
+        "magnification": true,
+        "magnifyScale": 1.6,
+        "magnifyRadius": 140,
+        "indicatorStyle": "bar",
+        "background": "glass"
+      },
+      "animations": {
+        "preset": "snappy",
+        "stiffness": 380,
+        "damping": 28,
+        "mass": 0.9,
+        "openStyle": "scale",
+        "glideHighlight": true
+      },
+      "icons": {
+        "pack": "system",
+        "plate": false
+      }
+    }
+  },
+  "light-air": {
+    "label": "Light Air",
+    "desc": "Bright light glass.",
+    "settings": {
+      "appearance": {
+        "mode": "light",
+        "glass": "light",
+        "glassOpacity": 0.55,
+        "cornerStyle": "rounded",
+        "cornerRadius": 24,
+        "accent": "#007aff",
+        "borderGlow": true,
+        "glassShine": 0.6
+      },
+      "dock": {
+        "style": "floating",
+        "iconSize": 56,
+        "spacing": 8,
+        "padding": 10,
+        "margin": 12,
+        "magnification": true,
+        "magnifyScale": 1.7,
+        "magnifyRadius": 150,
+        "indicatorStyle": "dot",
+        "background": "glass"
+      },
+      "animations": {
+        "preset": "mac",
+        "stiffness": 260,
+        "damping": 22,
+        "mass": 1,
+        "openStyle": "fade",
+        "glideHighlight": false
+      },
+      "icons": {
+        "pack": "squircle",
+        "plate": true
+      }
+    }
+  },
+  "minimal-square": {
+    "label": "Minimal Square",
+    "desc": "Square corners, no magnification, edge-to-edge bar.",
+    "settings": {
+      "appearance": {
+        "glass": "dark",
+        "glassOpacity": 0.7,
+        "cornerStyle": "square",
+        "cornerRadius": 0,
+        "accent": "#30d158",
+        "borderGlow": false,
+        "glassShine": 0.2
+      },
+      "dock": {
+        "style": "bar",
+        "iconSize": 40,
+        "spacing": 6,
+        "padding": 6,
+        "margin": 0,
+        "magnification": false,
+        "magnifyScale": 1.0,
+        "indicatorStyle": "bar",
+        "background": "glass"
+      },
+      "animations": {
+        "preset": "minimal",
+        "stiffness": 420,
+        "damping": 40,
+        "mass": 1,
+        "openStyle": "fade",
+        "glideHighlight": false,
+        "bounceOnLaunch": false
+      },
+      "icons": {
+        "pack": "mono",
+        "plate": false
+      }
+    }
+  },
+  "neon": {
+    "label": "Neon",
+    "desc": "Clear glass with a glowing accent.",
+    "settings": {
+      "appearance": {
+        "mode": "dark",
+        "glass": "clear",
+        "glassOpacity": 0.22,
+        "cornerStyle": "rounded",
+        "cornerRadius": 30,
+        "accent": "#ff375f",
+        "borderGlow": true,
+        "glassShine": 0.9
+      },
+      "dock": {
+        "style": "floating",
+        "iconSize": 54,
+        "spacing": 12,
+        "padding": 12,
+        "margin": 16,
+        "magnification": true,
+        "magnifyScale": 2.0,
+        "magnifyRadius": 180,
+        "indicatorStyle": "glow",
+        "background": "glass"
+      },
+      "animations": {
+        "preset": "bouncy",
+        "stiffness": 220,
+        "damping": 12,
+        "mass": 1,
+        "openStyle": "liquid",
+        "glideHighlight": true
+      },
+      "icons": {
+        "pack": "outline",
+        "plate": false
+      }
+    }
+  }
+}

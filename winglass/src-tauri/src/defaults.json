@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "general": {
+    "enabled": true,
+    "hideTaskbar": true,
+    "reserveSpace": false,
+    "monitors": "all",
+    "trayIcon": true,
+    "openSettingsOnLaunch": false
+  },
+  "appearance": {
+    "mode": "dark",
+    "autoSource": "schedule",
+    "lightFrom": "07:00",
+    "darkFrom": "19:00",
+    "syncWindowsTheme": false,
+    "accent": "#0a84ff",
+    "glass": "liquid",
+    "glassOpacity": 0.42,
+    "borderGlow": true,
+    "shadow": 0.55,
+    "cornerStyle": "rounded",
+    "cornerRadius": 22,
+    "font": "system",
+    "reduceTransparency": false,
+    "glassShine": 0.7
+  },
+  "dock": {
+    "style": "floating",
+    "position": "bottom",
+    "scale": 100,
+    "iconSize": 56,
+    "spacing": 8,
+    "padding": 10,
+    "margin": 12,
+    "autoHide": "off",
+    "autoHideDelay": 450,
+    "magnification": true,
+    "magnifyScale": 1.75,
+    "magnifyRadius": 150,
+    "showRunning": true,
+    "showRunningNotPinned": true,
+    "indicatorStyle": "dot",
+    "showLabels": true,
+    "showPreviews": true,
+    "previewDelay": 450,
+    "showBadges": true,
+    "showRecycleBin": true,
+    "showSeparator": true,
+    "clickToMinimize": true,
+    "lock": false,
+    "background": "glass",
+    "backgroundColor": "#1c1c1e",
+    "backgroundImage": "",
+    "backgroundImageOpacity": 0.6,
+    "pinned": [
+      {
+        "id": "s-start",
+        "type": "special",
+        "action": "start",
+        "name": "Start"
+      },
+      {
+        "id": "p-explorer",
+        "name": "File Explorer",
+        "path": "C:\\Windows\\explorer.exe",
+        "exe": "explorer.exe"
+      },
+      {
+        "id": "p-edge",
+        "name": "Microsoft Edge",
+        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "exe": "msedge.exe"
+      },
+      {
+        "id": "p-notepad",
+        "name": "Notepad",
+        "path": "C:\\Windows\\notepad.exe",
+        "exe": "notepad.exe"
+      },
+      {
+        "id": "s-cc",
+        "type": "special",
+        "action": "controlcenter",
+        "name": "Control Center"
+      },
+      {
+        "id": "s-settings",
+        "type": "special",
+        "action": "settings",
+        "name": "Winglass Settings"
+      }
+    ]
+  },
+  "animations": {
+    "enabled": true,
+    "preset": "mac",
+    "speed": 1.0,
+    "intensity": 1.0,
+    "stiffness": 260,
+    "damping": 22,
+    "mass": 1.0,
+    "glideHighlight": true,
+    "bounceOnLaunch": true,
+    "bounceCount": 3,
+    "bounceHeight": 26,
+    "openStyle": "liquid",
+    "floatIdle": false,
+    "floatAmount": 2,
+    "hoverRotate": 0,
+    "pageTransitions": true,
+    "customPresets": []
+  },
+  "widgets": {
+    "enabled": true,
+    "snap": true,
+    "gridSize": 20,
+    "opacity": 1,
+    "clock24h": true,
+    "temperatureUnit": "c",
+    "weatherLocation": "Amsterdam",
+    "weatherLat": 52.3676,
+    "weatherLon": 4.9041,
+    "onTop": false,
+    "items": [
+      {
+        "id": "w-clock",
+        "type": "clock-digital",
+        "x": 40,
+        "y": 70,
+        "w": 260,
+        "h": 120,
+        "opts": {}
+      },
+      {
+        "id": "w-cal",
+        "type": "calendar",
+        "x": 40,
+        "y": 210,
+        "w": 260,
+        "h": 260,
+        "opts": {}
+      },
+      {
+        "id": "w-perf",
+        "type": "system",
+        "x": 320,
+        "y": 70,
+        "w": 260,
+        "h": 160,
+        "opts": {}
+      }
+    ]
+  },
+  "wallpapers": {
+    "mode": "system",
+    "image": "",
+    "live": {
+      "kind": "builtin",
+      "builtin": "aurora",
+      "path": "",
+      "url": "",
+      "fit": "cover",
+      "muted": true
+    },
+    "pauseOnBattery": true,
+    "pauseWhenCovered": true,
+    "slideshow": {
+      "enabled": false,
+      "folder": "",
+      "everyMin": 30
+    }
+  },
+  "icons": {
+    "pack": "system",
+    "customFolder": "",
+    "overrides": {},
+    "plate": false,
+    "plateColor": "#ffffff",
+    "iconPadding": 0,
+    "tintAccent": false,
+    "grayscaleInactive": false
+  },
+  "cursor": {
+    "enabled": false,
+    "style": "mac",
+    "size": 32,
+    "accentColor": "#0a84ff"
+  },
+  "controlCenter": {
+    "enabled": true,
+    "closeOnBlur": true,
+    "showWifi": true,
+    "showBluetooth": true,
+    "showFocus": true,
+    "showAppearance": true,
+    "showVolume": true,
+    "showBrightness": true,
+    "showBattery": true,
+    "showQuickLinks": true,
+    "showWinglassToggles": true
+  },
+  "topbar": {
+    "enabled": true,
+    "height": 28,
+    "transparent": false,
+    "showAppName": true,
+    "showClock": true,
+    "clock24h": true,
+    "showDate": true,
+    "showBattery": true,
+    "showWifi": true,
+    "showVolume": true,
+    "showControlCenter": true,
+    "autoHide": false,
+    "island": {
+      "enabled": true,
+      "showNowPlaying": true,
+      "showCharging": true,
+      "showFocus": true,
+      "showToasts": true,
+      "expandOnHover": true
+    }
+  },
+  "shortcuts": {
+    "toggleDock": "Ctrl+Alt+D",
+    "openSettings": "Ctrl+Alt+S",
+    "controlCenter": "Ctrl+Alt+C",
+    "toggleWidgets": "Ctrl+Alt+W",
+    "toggleGameMode": "Ctrl+Alt+G",
+    "toggleTheme": "Ctrl+Alt+T",
+    "toggleFocus": "Ctrl+Alt+F",
+    "cycleProfile": "Ctrl+Alt+P"
+  },
+  "performance": {
+    "fps": 60,
+    "lowPower": false,
+    "pauseOnBattery": false,
+    "statsIntervalMs": 1500,
+    "disableBlur": false,
+    "disableShadows": false
+  },
+  "gaming": {
+    "enabled": true,
+    "detectFullscreen": true,
+    "apps": [],
+    "hideDock": true,
+    "hideTopbar": true,
+    "hideWidgets": true,
+    "pauseWallpaper": true
+  },
+  "startup": {
+    "launchAtLogin": false,
+    "delaySec": 0,
+    "autoRestart": true,
+    "safeModeAfterCrashes": 3
+  },
+  "notifications": {
+    "toasts": true,
+    "toastSeconds": 4,
+    "lowBattery": true,
+    "lowBatteryLevel": 20,
+    "focus": false,
+    "dndSchedule": false,
+    "dndFrom": "22:00",
+    "dndTo": "07:00"
+  },
+  "privacy": {
+    "hideTitles": false,
+    "disablePreviews": false,
+    "offline": false,
+    "hiddenApps": []
+  },
+  "updates": {
+    "repo": "",
+    "checkOnStart": false
+  },
+  "profiles": {
+    "current": "Default",
+    "autoBatteryProfile": "",
+    "items": {}
+  },
+  "userPresets": {},
+  "customShortcuts": []
+}

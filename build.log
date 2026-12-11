@@ -1,0 +1,90 @@
+
+added 2 packages, and audited 3 packages in 5s
+
+1 package is looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+> winglass@1.0.0 check
+> node scripts/check-settings.mjs && node scripts/check-js.mjs && node scripts/check-contract.mjs
+
+check-settings: OK (176 settings, 154 bound controls, 14 managed by panels)
+check-js: 12 scripts OK
+check-contract: 60 commands (60 registered), 116 UI call sites, 20 listened events, 18 emitted events
+  note: dynamic call ui/settings-comp.js:7 W.invoke(cmd, ...)
+  warn: command "set_setting" is never called with a literal name from the UI
+  warn: command "geometry" is never called with a literal name from the UI
+  warn: Rust emits "restored" but no UI script listens for it
+check-contract: OK
+warning: unused import: `w`
+  --> src\guard.rs:15:12
+   |
+15 |     core::{w, PCWSTR},
+   |            ^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `current_wallpaper` is never used
+   --> src\shell.rs:354:8
+    |
+354 | pub fn current_wallpaper() -> String {
+    |        ^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `original_wallpaper` is never used
+   --> src\shell.rs:358:8
+    |
+358 | pub fn original_wallpaper() -> String {
+    |        ^^^^^^^^^^^^^^^^^^
+
+warning: function `sync_async` is never used
+   --> src\wm.rs:378:8
+    |
+378 | pub fn sync_async(app: &AppHandle) {
+    |        ^^^^^^^^^^
+
+warning: `winglass` (bin "winglass") generated 4 warnings (run `cargo fix --bin "winglass" -p winglass` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2m 16s
+        Info Looking up installed tauri packages to check mismatched versions...
+warning: unused import: `w`
+  --> src\guard.rs:15:12
+   |
+15 |     core::{w, PCWSTR},
+   |            ^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `current_wallpaper` is never used
+   --> src\shell.rs:354:8
+    |
+354 | pub fn current_wallpaper() -> String {
+    |        ^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `original_wallpaper` is never used
+   --> src\shell.rs:358:8
+    |
+358 | pub fn original_wallpaper() -> String {
+    |        ^^^^^^^^^^^^^^^^^^
+
+warning: function `sync_async` is never used
+   --> src\wm.rs:378:8
+    |
+378 | pub fn sync_async(app: &AppHandle) {
+    |        ^^^^^^^^^^
+
+warning: `winglass` (bin "winglass") generated 4 warnings (run `cargo fix --bin "winglass" -p winglass` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 4m 13s
+       Built application at: D:\a\winglass\winglass\winglass\src-tauri\target\release\winglass.exe
+        Info Patching D:\a\winglass\winglass\winglass\src-tauri\target\release\winglass.exe with bundle type information: nsis
+        Info validating hash
+        Info extracting NSIS
+        Info validating hash
+        Info Target: x64
+     Running makensis to produce D:\a\winglass\winglass\winglass\src-tauri\target\release\bundle\nsis\Winglass_1.0.0_x64-setup.exe
+    Finished 1 bundle at:
+        D:\a\winglass\winglass\winglass\src-tauri\target\release\bundle\nsis\Winglass_1.0.0_x64-setup.exe (2.10 MiB)
+
